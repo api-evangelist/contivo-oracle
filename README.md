@@ -64,21 +64,40 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Contivo Oracle provides a source‑first I‑Ching and Rider‑Waite tarot divination service via a streamable HTTP MCP endpoint. The service returns deterministic readings of the 64 hexagrams and 384 lines, accompanied by bilingual classical source texts. It is hosted at contivo‑oracle.supersubject.ai and the codebase is open‑source on GitHub, offering both an iOS app and a public Worker backend. The platform emphasizes reflection over prediction, delivering up to 30 readings per day per anonymous caller.
+Contivo Oracle provides a source‑first I‑Ching and Rider‑Waite tarot reflection service via a public MCP backend. Users submit a question, receive a hexagram or tarot spread, and then read classical source notes before an AI‑generated reflection. The service emphasizes reflection over prediction, offering multilingual support and a privacy‑focused web interface.
 
-**Areas:** divination · i-ching · tarot · oracle · open-source
+**Areas:** Company · I-Ching · Tarot · Divination · Reflection
 
 ## Contivo Oracle on APIs.io
 
 Everything profiled for Contivo Oracle is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/contivo-oracle/](https://apis.io/providers/contivo-oracle/)** — or go straight to one of the APIs or properties below.
 
-### APIs (1)
+### APIs (2)
 
-- [Contivo Oracle MCP](https://apis.io/apis/contivo-oracle/contivo-oracle-mcp/) — Streamable HTTP MCP endpoint providing I‑Ching and Tarot divination readings.
+- [Contivo Oracle MCP](https://apis.io/apis/contivo-oracle/contivo-oracle-mcp/) — Contivo Oracle provides a source‑first I‑Ching and Rider‑Waite tarot reflection service via a public MCP backend. Users submit a question, receive a…
+- [Contivo Oracle API](https://apis.io/apis/contivo-oracle/contivo-oracle-api/) — Contivo Oracle API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-04); not the provider's own document.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### JSON Schema (1)
+
+The data models the API reads and writes.
+
+- [PostV1AgentsConnectRequest](https://apis.io/schemas/contivo-oracle/contivo-oracle-post-v1-agents-connect-request/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Contivo Oracle Context](https://apis.io/jsonld/contivo-oracle/contivo-oracle-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Contivo Oracle API Rules](https://apis.io/rules/contivo-oracle/contivo-oracle-rules/)
 
 #### Security (1)
 
@@ -95,22 +114,22 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 5.3** — minimal · rubric 0.30.0 · scored 2026-12-04
+**Kin Score 28.5** — thin · rubric 0.30.0 · scored 2026-12-04
 
 | Facet | Score |
 |---|---|
-| Discoverability | 56.7 |
-| Contract quality | 0.0 |
-| Contract governance | 0.0 |
+| Discoverability | 65.0 |
+| Contract quality | 48.4 |
+| Contract governance | 79.1 |
 | Operational transparency | 0.0 |
 | Developer ergonomics | 9.5 |
 | Access clarity | 0.0 |
 
-**Agent readiness 5.9** — agent-aware
+**Agent readiness 20.2** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
-| Spec Presence | — |
+| Spec Presence | yes |
 | Agentic Access | — |
 | Reversibility Documented | — |
 | MCP Server | documented (partial credit) |
@@ -130,14 +149,14 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
 | Pagination Ratio | na |
-| Operation Distinctiveness | na |
+| Operation Distinctiveness | distinct |
 | MCP Tool Quality | na |
 | Onboarding Descriptor | — |
 | Dns Aid Index | na |
 | Markdown Negotiation | na |
 | Unattended Agent Grants | na |
 
-**Regulatory alignment 0.0** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 4.9** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/contivo-oracle/](https://apis.io/providers/contivo-oracle/).
 
